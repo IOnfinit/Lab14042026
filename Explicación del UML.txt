@@ -1,0 +1,3 @@
+Explicación del UML
+
+Primero tenemos la clase Mascota, de la cual las flechas blancas indican que heredan atributos o métodos de esta, la clase Mascota consta de 2 atributos protegidos, nombre y edad, los métodos que se emplearan serán hacerSonido y mostrarSonido, los cuales serán de tipo void, bastantes explicativos por si mismos, muestran un System.out.println();, luego tienes las 2 clases que heredaran los atributos y métodos en cierta manera de la clase Mascota, luego en el main, creas los objetos acorde a esas clases hijas (ósea las que heredan), el nombre lo decides tu y llamadas al método el cual te muestra lo que quieras, en este caso hacerSonido y mostrarSonido.
